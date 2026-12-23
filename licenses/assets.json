@@ -1,0 +1,77 @@
+{
+  "scope": "Bundled media/font provenance, reviewed 2026-12-22. Hashes identify reviewed files; they do not prove ownership.",
+  "assets": [
+    {
+      "path": "mobile/assets/nepal-trail.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ABC_-_Trail_toward_Machhapuchchhre_Base_Camp,_Nepal,_2016.jpg",
+      "license": "CC-BY-SA-4.0",
+      "provenance": "Wikimedia Commons photograph by Josep M. Gracia",
+      "changes": "Resized to 1600 pixels, JPEG compressed, cover cropped, translucent overlays.",
+      "sha256": "cb50f446d52c21a4901c00d444daa4569170780c14fffe52cb1fa7fc33814303"
+    },
+    {
+      "path": "mobile/assets/nepal-forest.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Forest_of_Annapurna_conservation_area.jpg",
+      "license": "CC-BY-SA-4.0",
+      "provenance": "Wikimedia Commons photograph by Adheeshbikram",
+      "changes": "Resized to 1440 pixels, JPEG compressed, cover cropped, dark overlay.",
+      "sha256": "46eaa8a8d6bdc79d256c8c5cebfe35b7ca26eb7a4026f9306fa594aaf57ab4ae"
+    },
+    {
+      "path": "mobile/assets/fonts/Manrope_400Regular.ttf",
+      "source": "https://www.npmjs.com/package/@expo-google-fonts/manrope/v/0.4.3",
+      "license": "OFL-1.1",
+      "provenance": "The Manrope Project Authors; unmodified static TTF distributed by @expo-google-fonts/manrope 0.4.3",
+      "changes": "None",
+      "sha256": "b5e3105945aac85a820133ec66b516a4514e6fb242b31f2696b15adf43683d46"
+    },
+    {
+      "path": "mobile/assets/fonts/Manrope_500Medium.ttf",
+      "source": "https://www.npmjs.com/package/@expo-google-fonts/manrope/v/0.4.3",
+      "license": "OFL-1.1",
+      "provenance": "The Manrope Project Authors; unmodified static TTF distributed by @expo-google-fonts/manrope 0.4.3",
+      "changes": "None",
+      "sha256": "107539ab6cbcd87601737a1a37ca3693fc7b32cb3939550a88ac583e1cedbd6d"
+    },
+    {
+      "path": "mobile/assets/fonts/Manrope_600SemiBold.ttf",
+      "source": "https://www.npmjs.com/package/@expo-google-fonts/manrope/v/0.4.3",
+      "license": "OFL-1.1",
+      "provenance": "The Manrope Project Authors; unmodified static TTF distributed by @expo-google-fonts/manrope 0.4.3",
+      "changes": "None",
+      "sha256": "7efdba6b327f92764469e8c2d21f9db8638f9e7b4423cb7d65006f8e8d08024c"
+    },
+    {
+      "path": "mobile/assets/fonts/Manrope_700Bold.ttf",
+      "source": "https://www.npmjs.com/package/@expo-google-fonts/manrope/v/0.4.3",
+      "license": "OFL-1.1",
+      "provenance": "The Manrope Project Authors; unmodified static TTF distributed by @expo-google-fonts/manrope 0.4.3",
+      "changes": "None",
+      "sha256": "42f1d9457585365aff770da0605923d5adceb8a390761c031a60ae076e93b0db"
+    },
+    {
+      "path": "mobile/assets/fonts/Manrope_800ExtraBold.ttf",
+      "source": "https://www.npmjs.com/package/@expo-google-fonts/manrope/v/0.4.3",
+      "license": "OFL-1.1",
+      "provenance": "The Manrope Project Authors; unmodified static TTF distributed by @expo-google-fonts/manrope 0.4.3",
+      "changes": "None",
+      "sha256": "3182b364667e58b58a7ff05a91abfebdd927f1fedbb702df3fb91d20cee23e4f"
+    },
+    {
+      "path": "docs/spotme-demo.jpg",
+      "source": "Local SpotMe development screenshot",
+      "license": "NOASSERTION \u2014 no additional reuse license granted for SpotMe material",
+      "provenance": "Screenshot of SpotMe demo UI with fictional profiles; visually reviewed. No imported inspiration screenshot.",
+      "changes": "None",
+      "sha256": "c78871240a9174c1e1330100f4c12359ade509df6fe9ec3b5d1ac5becad3e02d"
+    },
+    {
+      "path": "docs/spotme-glass.jpg",
+      "source": "Local SpotMe development screenshot",
+      "license": "NOASSERTION \u2014 no additional reuse license granted for SpotMe material",
+      "provenance": "Screenshot of SpotMe demo UI with fictional profiles; visually reviewed. No imported inspiration screenshot.",
+      "changes": "None",
+      "sha256": "966c714990913b4f172bb362e6561851b1db3c6846078df137cbc4cf6fe522e2"
+    }
+  ]
+}

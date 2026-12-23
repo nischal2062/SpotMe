@@ -1,0 +1,9 @@
+html, body, #root { height: 100%; width: 100%; }
+body { margin: 0; background: #f7f7f5; }
+#root { display: flex; min-height: 100%; }
+* { box-sizing: border-box; }
+input, textarea { font-family: inherit; }
+[role="button"], [role="tab"] { transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease; cursor: pointer; }
+[role="button"]:hover:not([aria-disabled="true"]), [role="tab"]:hover { transform: translateY(-2px); }
+[role="button"]:focus-visible, [role="tab"]:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #333; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

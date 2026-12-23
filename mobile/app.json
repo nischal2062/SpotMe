@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "SpotMe",
+    "slug": "spotme",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-notifications",
+      "expo-font"
+    ],
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "SpotMe · Southern Miss"
+    }
+  }
+}
