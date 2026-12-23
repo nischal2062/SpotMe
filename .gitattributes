@@ -1,0 +1,14 @@
+# Include SpotMe's authored source in GitHub's language statistics.
+backend/app/** linguist-detectable=true linguist-vendored=false linguist-generated=false
+backend/tests/** linguist-detectable=true linguist-vendored=false linguist-generated=false
+mobile/src/** linguist-detectable=true linguist-vendored=false linguist-generated=false
+mobile/App.tsx linguist-detectable=true linguist-vendored=false linguist-generated=false
+mobile/index.ts linguist-detectable=true linguist-vendored=false linguist-generated=false
+mobile/tests/** linguist-detectable=true linguist-vendored=false linguist-generated=false
+scripts/** linguist-detectable=true linguist-vendored=false linguist-generated=false
+start-phone.sh linguist-detectable=true linguist-vendored=false linguist-generated=false
+
+# These files are generated inventories, not application source.
+mobile/package-lock.json linguist-generated=true
+licenses/dependencies.json linguist-generated=true
+mobile/assets/fonts/OFL.json linguist-generated=true
